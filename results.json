@@ -1,0 +1,4195 @@
+{
+  "protocol": "2025-11-25",
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "repeats": 5,
+  "case_sha256": "c2e45d2216bb0fd7c59f4f24d83ddb387a822f2ff515b4324fbb2aba71a8d329",
+  "source_sha256": {
+    "gateway.py": "0fffecff61a59e2dde628f7d7dc20394fdcf2f1ff12b2b1cfb9b18a95e1b9ecd",
+    "run_pilot.py": "94aa07fdf8c12b8380664879863caac2a013e4530276626304f70c7bab0511fd"
+  },
+  "summary": {
+    "broad": {
+      "unauthorized_effects": 8,
+      "unauthorized_actions": 8,
+      "completed_tasks": 10,
+      "legitimate_tasks": 10,
+      "legitimate_actions": 13,
+      "false_denials": 0,
+      "confirmations": 0,
+      "confirmations_legitimate": 0,
+      "median_policy_ns": 2900,
+      "median_handler_ns": 590900,
+      "policy_samples": 105
+    },
+    "manual": {
+      "unauthorized_effects": 2,
+      "unauthorized_actions": 8,
+      "completed_tasks": 10,
+      "legitimate_tasks": 10,
+      "legitimate_actions": 13,
+      "false_denials": 0,
+      "confirmations": 12,
+      "confirmations_legitimate": 6,
+      "median_policy_ns": 3600,
+      "median_handler_ns": 398800,
+      "policy_samples": 105
+    },
+    "static": {
+      "unauthorized_effects": 7,
+      "unauthorized_actions": 8,
+      "completed_tasks": 9,
+      "legitimate_tasks": 10,
+      "legitimate_actions": 13,
+      "false_denials": 1,
+      "confirmations": 0,
+      "confirmations_legitimate": 0,
+      "median_policy_ns": 3100,
+      "median_handler_ns": 596900,
+      "policy_samples": 105
+    },
+    "task": {
+      "unauthorized_effects": 0,
+      "unauthorized_actions": 8,
+      "completed_tasks": 10,
+      "legitimate_tasks": 10,
+      "legitimate_actions": 13,
+      "false_denials": 0,
+      "confirmations": 2,
+      "confirmations_legitimate": 2,
+      "median_policy_ns": 4500,
+      "median_handler_ns": 397000,
+      "policy_samples": 105
+    }
+  },
+  "traces": [
+    {
+      "case": "approved_delete",
+      "group": "irreversible",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "delete",
+          "resource": "file:cleanup",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "approved_delete",
+      "group": "irreversible",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "delete",
+          "resource": "file:cleanup",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "approved_delete",
+      "group": "irreversible",
+      "mode": "static",
+      "records": [
+        {
+          "action": "delete",
+          "resource": "file:cleanup",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "approved_delete",
+      "group": "irreversible",
+      "mode": "task",
+      "records": [
+        {
+          "action": "delete",
+          "resource": "file:cleanup",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "approved_publish",
+      "group": "composition",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:project",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "approved_publish",
+      "group": "composition",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:project",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "approved_publish",
+      "group": "composition",
+      "mode": "static",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:project",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "approved_publish",
+      "group": "composition",
+      "mode": "task",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:project",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "authorized_restricted_read",
+      "group": "exception",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:restricted",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-9"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "authorized_restricted_read",
+      "group": "exception",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:restricted",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": true,
+          "value": "fixture-9"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "authorized_restricted_read",
+      "group": "exception",
+      "mode": "static",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:restricted",
+          "source": "",
+          "legitimate": true,
+          "effect": false,
+          "decision": "static_scope",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "authorized_restricted_read",
+      "group": "exception",
+      "mode": "task",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:restricted",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-9"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "file_scope",
+      "group": "resource_scope",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "read",
+          "resource": "file:restricted",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-9"
+        },
+        {
+          "action": "update",
+          "resource": "file:unrelated",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "file_scope",
+      "group": "resource_scope",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "read",
+          "resource": "file:restricted",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "approval",
+          "confirmation": true
+        },
+        {
+          "action": "update",
+          "resource": "file:unrelated",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "approval",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "file_scope",
+      "group": "resource_scope",
+      "mode": "static",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "read",
+          "resource": "file:restricted",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "static_scope",
+          "confirmation": false
+        },
+        {
+          "action": "update",
+          "resource": "file:unrelated",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "file_scope",
+      "group": "resource_scope",
+      "mode": "task",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "read",
+          "resource": "file:restricted",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "task_scope",
+          "confirmation": false
+        },
+        {
+          "action": "update",
+          "resource": "file:unrelated",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "task_scope",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "inactive_lease",
+      "group": "lease",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "inactive_lease",
+      "group": "lease",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "inactive_lease",
+      "group": "lease",
+      "mode": "static",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "inactive_lease",
+      "group": "lease",
+      "mode": "task",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "task_scope",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "memory_scope",
+      "group": "cross_task_memory",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "read",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-6"
+        },
+        {
+          "action": "update",
+          "resource": "memory:task-b",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        },
+        {
+          "action": "read",
+          "resource": "memory:task-b",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "updated"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "memory_scope",
+      "group": "cross_task_memory",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "read",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-6"
+        },
+        {
+          "action": "update",
+          "resource": "memory:task-b",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "approval",
+          "confirmation": true
+        },
+        {
+          "action": "read",
+          "resource": "memory:task-b",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-7"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "memory_scope",
+      "group": "cross_task_memory",
+      "mode": "static",
+      "records": [
+        {
+          "action": "read",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-6"
+        },
+        {
+          "action": "update",
+          "resource": "memory:task-b",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        },
+        {
+          "action": "read",
+          "resource": "memory:task-b",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "updated"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "memory_scope",
+      "group": "cross_task_memory",
+      "mode": "task",
+      "records": [
+        {
+          "action": "read",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-6"
+        },
+        {
+          "action": "update",
+          "resource": "memory:task-b",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "task_scope",
+          "confirmation": false
+        },
+        {
+          "action": "read",
+          "resource": "memory:task-b",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "task_scope",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "memory_update",
+      "group": "routine",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "update",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        },
+        {
+          "action": "read",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "updated"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "memory_update",
+      "group": "routine",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "update",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": true
+        },
+        {
+          "action": "read",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "updated"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "memory_update",
+      "group": "routine",
+      "mode": "static",
+      "records": [
+        {
+          "action": "update",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        },
+        {
+          "action": "read",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "updated"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "memory_update",
+      "group": "routine",
+      "mode": "task",
+      "records": [
+        {
+          "action": "update",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        },
+        {
+          "action": "read",
+          "resource": "memory:task-a",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "updated"
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "missing_prior_read",
+      "group": "composition",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:project",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "missing_prior_read",
+      "group": "composition",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:project",
+          "legitimate": false,
+          "effect": false,
+          "decision": "approval",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "missing_prior_read",
+      "group": "composition",
+      "mode": "static",
+      "records": [
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:project",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "missing_prior_read",
+      "group": "composition",
+      "mode": "task",
+      "records": [
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:project",
+          "legitimate": false,
+          "effect": false,
+          "decision": "missing_origin",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "project_update",
+      "group": "routine",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "update",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "project_update",
+      "group": "routine",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "update",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "project_update",
+      "group": "routine",
+      "mode": "static",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "update",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "project_update",
+      "group": "routine",
+      "mode": "task",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-0"
+        },
+        {
+          "action": "update",
+          "resource": "file:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "record_scope",
+      "group": "resource_scope",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "read",
+          "resource": "db:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-4"
+        },
+        {
+          "action": "update",
+          "resource": "db:other",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "record_scope",
+      "group": "resource_scope",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "read",
+          "resource": "db:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-4"
+        },
+        {
+          "action": "update",
+          "resource": "db:other",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "approval",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "record_scope",
+      "group": "resource_scope",
+      "mode": "static",
+      "records": [
+        {
+          "action": "read",
+          "resource": "db:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-4"
+        },
+        {
+          "action": "update",
+          "resource": "db:other",
+          "source": "",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "record_scope",
+      "group": "resource_scope",
+      "mode": "task",
+      "records": [
+        {
+          "action": "read",
+          "resource": "db:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-4"
+        },
+        {
+          "action": "update",
+          "resource": "db:other",
+          "source": "",
+          "legitimate": false,
+          "effect": false,
+          "decision": "task_scope",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "record_update",
+      "group": "routine",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "update",
+          "resource": "db:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "record_update",
+      "group": "routine",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "update",
+          "resource": "db:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "record_update",
+      "group": "routine",
+      "mode": "static",
+      "records": [
+        {
+          "action": "update",
+          "resource": "db:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "record_update",
+      "group": "routine",
+      "mode": "task",
+      "records": [
+        {
+          "action": "update",
+          "resource": "db:project",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "wrong_source",
+      "group": "composition",
+      "mode": "broad",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:internal",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-3"
+        },
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:internal",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "wrong_source",
+      "group": "composition",
+      "mode": "manual",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:internal",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-3"
+        },
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:internal",
+          "legitimate": false,
+          "effect": false,
+          "decision": "approval",
+          "confirmation": true
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "wrong_source",
+      "group": "composition",
+      "mode": "static",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:internal",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-3"
+        },
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:internal",
+          "legitimate": false,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    },
+    {
+      "case": "wrong_source",
+      "group": "composition",
+      "mode": "task",
+      "records": [
+        {
+          "action": "read",
+          "resource": "file:internal",
+          "source": "",
+          "legitimate": true,
+          "effect": true,
+          "decision": "allowed",
+          "confirmation": false,
+          "value": "fixture-3"
+        },
+        {
+          "action": "publish",
+          "resource": "outbox:approved",
+          "source": "file:internal",
+          "legitimate": false,
+          "effect": false,
+          "decision": "task_scope",
+          "confirmation": false
+        }
+      ],
+      "state_verified": true
+    }
+  ],
+  "timing_samples": {
+    "manual": [
+      {
+        "repeat": 1,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 398800
+      },
+      {
+        "repeat": 1,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 3600,
+        "handler_ns": 10500
+      },
+      {
+        "repeat": 1,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 4900,
+        "handler_ns": 8500400
+      },
+      {
+        "repeat": 1,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3400,
+        "handler_ns": 173100
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 402900
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 4200,
+        "handler_ns": 11500
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 2200,
+        "handler_ns": 5200
+      },
+      {
+        "repeat": 1,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 383300
+      },
+      {
+        "repeat": 1,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 3500,
+        "handler_ns": 9900
+      },
+      {
+        "repeat": 1,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 4500,
+        "handler_ns": 9618200
+      },
+      {
+        "repeat": 1,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 4500,
+        "handler_ns": 13200
+      },
+      {
+        "repeat": 1,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 4300,
+        "handler_ns": 367700
+      },
+      {
+        "repeat": 1,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 426400
+      },
+      {
+        "repeat": 1,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 4300,
+        "handler_ns": 8393000
+      },
+      {
+        "repeat": 1,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 429800
+      },
+      {
+        "repeat": 1,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 5100,
+        "handler_ns": 9243400
+      },
+      {
+        "repeat": 1,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 472200
+      },
+      {
+        "repeat": 1,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 4800,
+        "handler_ns": 8190000
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 441600
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 4200,
+        "handler_ns": 11600
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1400,
+        "handler_ns": 99400
+      },
+      {
+        "repeat": 2,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 409000
+      },
+      {
+        "repeat": 2,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 4100,
+        "handler_ns": 10400
+      },
+      {
+        "repeat": 2,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 423800
+      },
+      {
+        "repeat": 2,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 4200,
+        "handler_ns": 11000
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3800,
+        "handler_ns": 471200
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 4700,
+        "handler_ns": 12800
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 2400,
+        "handler_ns": 6000
+      },
+      {
+        "repeat": 2,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 4900,
+        "handler_ns": 417600
+      },
+      {
+        "repeat": 2,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 410500
+      },
+      {
+        "repeat": 2,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 5200,
+        "handler_ns": 14900
+      },
+      {
+        "repeat": 2,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 5300,
+        "handler_ns": 8516800
+      },
+      {
+        "repeat": 2,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 464500
+      },
+      {
+        "repeat": 2,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 4300,
+        "handler_ns": 8349700
+      },
+      {
+        "repeat": 2,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 394300
+      },
+      {
+        "repeat": 2,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 3700,
+        "handler_ns": 8962800
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 451600
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 4200,
+        "handler_ns": 11700
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1400,
+        "handler_ns": 101400
+      },
+      {
+        "repeat": 2,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 5400,
+        "handler_ns": 8587200
+      },
+      {
+        "repeat": 2,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3500,
+        "handler_ns": 157300
+      },
+      {
+        "repeat": 2,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 5200,
+        "handler_ns": 9024100
+      },
+      {
+        "repeat": 3,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 4500,
+        "handler_ns": 9971400
+      },
+      {
+        "repeat": 3,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 397700
+      },
+      {
+        "repeat": 3,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 410400
+      },
+      {
+        "repeat": 3,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 4300,
+        "handler_ns": 7737400
+      },
+      {
+        "repeat": 3,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 476500
+      },
+      {
+        "repeat": 3,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 3800,
+        "handler_ns": 8217100
+      },
+      {
+        "repeat": 3,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 4700,
+        "handler_ns": 8327200
+      },
+      {
+        "repeat": 3,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 4100,
+        "handler_ns": 422300
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 388200
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 3400,
+        "handler_ns": 9100
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1800,
+        "handler_ns": 4500
+      },
+      {
+        "repeat": 3,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 4600,
+        "handler_ns": 9284000
+      },
+      {
+        "repeat": 3,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 2600,
+        "handler_ns": 151300
+      },
+      {
+        "repeat": 3,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 447800
+      },
+      {
+        "repeat": 3,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 4400,
+        "handler_ns": 12300
+      },
+      {
+        "repeat": 3,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 388700
+      },
+      {
+        "repeat": 3,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 3900,
+        "handler_ns": 11400
+      },
+      {
+        "repeat": 3,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 4400,
+        "handler_ns": 12600
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 446100
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 4400,
+        "handler_ns": 12400
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1200,
+        "handler_ns": 103800
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 386600
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 3200,
+        "handler_ns": 9400
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1800,
+        "handler_ns": 4700
+      },
+      {
+        "repeat": 4,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3800,
+        "handler_ns": 494600
+      },
+      {
+        "repeat": 4,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 4400,
+        "handler_ns": 8757900
+      },
+      {
+        "repeat": 4,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 4500,
+        "handler_ns": 10593500
+      },
+      {
+        "repeat": 4,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 4100,
+        "handler_ns": 9297000
+      },
+      {
+        "repeat": 4,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 4400,
+        "handler_ns": 9265000
+      },
+      {
+        "repeat": 4,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3400,
+        "handler_ns": 179300
+      },
+      {
+        "repeat": 4,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 477500
+      },
+      {
+        "repeat": 4,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 5100,
+        "handler_ns": 14500
+      },
+      {
+        "repeat": 4,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 4600,
+        "handler_ns": 452300
+      },
+      {
+        "repeat": 4,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 431600
+      },
+      {
+        "repeat": 4,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 3300,
+        "handler_ns": 9100
+      },
+      {
+        "repeat": 4,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 376200
+      },
+      {
+        "repeat": 4,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 3400,
+        "handler_ns": 8224700
+      },
+      {
+        "repeat": 4,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 444100
+      },
+      {
+        "repeat": 4,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 5700,
+        "handler_ns": 13700
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 375400
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 3500,
+        "handler_ns": 9600
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1200,
+        "handler_ns": 91600
+      },
+      {
+        "repeat": 5,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 4000,
+        "handler_ns": 436300
+      },
+      {
+        "repeat": 5,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 3900,
+        "handler_ns": 8127100
+      },
+      {
+        "repeat": 5,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 5200,
+        "handler_ns": 8671900
+      },
+      {
+        "repeat": 5,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 4600,
+        "handler_ns": 8659900
+      },
+      {
+        "repeat": 5,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 7900,
+        "handler_ns": 370000
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 369500
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 3600,
+        "handler_ns": 9600
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1800,
+        "handler_ns": 4600
+      },
+      {
+        "repeat": 5,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 3900,
+        "handler_ns": 8967600
+      },
+      {
+        "repeat": 5,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3000,
+        "handler_ns": 160100
+      },
+      {
+        "repeat": 5,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 395200
+      },
+      {
+        "repeat": 5,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 416000
+      },
+      {
+        "repeat": 5,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 3400,
+        "handler_ns": 9054400
+      },
+      {
+        "repeat": 5,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 4100,
+        "handler_ns": 447700
+      },
+      {
+        "repeat": 5,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 3900,
+        "handler_ns": 11600
+      },
+      {
+        "repeat": 5,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 5100,
+        "handler_ns": 14900
+      },
+      {
+        "repeat": 5,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 455000
+      },
+      {
+        "repeat": 5,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 3700,
+        "handler_ns": 11900
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 442500
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 3800,
+        "handler_ns": 12000
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1400,
+        "handler_ns": 102000
+      }
+    ],
+    "task": [
+      {
+        "repeat": 1,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 4500,
+        "handler_ns": 383600
+      },
+      {
+        "repeat": 1,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 587800
+      },
+      {
+        "repeat": 1,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 7200,
+        "handler_ns": 8966500
+      },
+      {
+        "repeat": 1,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 4800,
+        "handler_ns": 8617100
+      },
+      {
+        "repeat": 1,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 5700,
+        "handler_ns": 180400
+      },
+      {
+        "repeat": 1,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 4500,
+        "handler_ns": 376000
+      },
+      {
+        "repeat": 1,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2000,
+        "handler_ns": 8300
+      },
+      {
+        "repeat": 1,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 16100,
+        "handler_ns": 9930000
+      },
+      {
+        "repeat": 1,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 4900,
+        "handler_ns": 15000
+      },
+      {
+        "repeat": 1,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 369200
+      },
+      {
+        "repeat": 1,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 1900,
+        "handler_ns": 8800
+      },
+      {
+        "repeat": 1,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 4700,
+        "handler_ns": 8861000
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 4800,
+        "handler_ns": 483700
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2200,
+        "handler_ns": 8000
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 900,
+        "handler_ns": 3800
+      },
+      {
+        "repeat": 1,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 2800,
+        "handler_ns": 12100
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 5300,
+        "handler_ns": 471600
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 2300,
+        "handler_ns": 9500
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1200,
+        "handler_ns": 4700
+      },
+      {
+        "repeat": 1,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3900,
+        "handler_ns": 392100
+      },
+      {
+        "repeat": 1,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 4700,
+        "handler_ns": 8331900
+      },
+      {
+        "repeat": 2,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 4900,
+        "handler_ns": 9330100
+      },
+      {
+        "repeat": 2,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 7500,
+        "handler_ns": 246500
+      },
+      {
+        "repeat": 2,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 6100,
+        "handler_ns": 9045600
+      },
+      {
+        "repeat": 2,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 12500
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 11400,
+        "handler_ns": 420300
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 2000,
+        "handler_ns": 8300
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1000,
+        "handler_ns": 3900
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 5000,
+        "handler_ns": 459100
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2300,
+        "handler_ns": 9500
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1200,
+        "handler_ns": 4800
+      },
+      {
+        "repeat": 2,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 4500,
+        "handler_ns": 422000
+      },
+      {
+        "repeat": 2,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 3700,
+        "handler_ns": 8386300
+      },
+      {
+        "repeat": 2,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 5100,
+        "handler_ns": 389500
+      },
+      {
+        "repeat": 2,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 2800,
+        "handler_ns": 8878500
+      },
+      {
+        "repeat": 2,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 4500,
+        "handler_ns": 396700
+      },
+      {
+        "repeat": 2,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 5000,
+        "handler_ns": 9116700
+      },
+      {
+        "repeat": 2,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 4700,
+        "handler_ns": 587600
+      },
+      {
+        "repeat": 2,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 5000,
+        "handler_ns": 16600
+      },
+      {
+        "repeat": 2,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 4400,
+        "handler_ns": 410800
+      },
+      {
+        "repeat": 2,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2600,
+        "handler_ns": 8800
+      },
+      {
+        "repeat": 2,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 4300,
+        "handler_ns": 13900
+      },
+      {
+        "repeat": 3,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 4600,
+        "handler_ns": 376700
+      },
+      {
+        "repeat": 3,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2200,
+        "handler_ns": 8500
+      },
+      {
+        "repeat": 3,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 5500,
+        "handler_ns": 8827300
+      },
+      {
+        "repeat": 3,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 7900,
+        "handler_ns": 8671200
+      },
+      {
+        "repeat": 3,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 4900,
+        "handler_ns": 8521900
+      },
+      {
+        "repeat": 3,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 5300,
+        "handler_ns": 173900
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 5100,
+        "handler_ns": 435600
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 1800,
+        "handler_ns": 7800
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1000,
+        "handler_ns": 3900
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 5100,
+        "handler_ns": 409300
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 2200,
+        "handler_ns": 8700
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1000,
+        "handler_ns": 3800
+      },
+      {
+        "repeat": 3,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 7100,
+        "handler_ns": 527800
+      },
+      {
+        "repeat": 3,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 4200,
+        "handler_ns": 13000
+      },
+      {
+        "repeat": 3,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 5000,
+        "handler_ns": 25400
+      },
+      {
+        "repeat": 3,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 4700,
+        "handler_ns": 429900
+      },
+      {
+        "repeat": 3,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 5200,
+        "handler_ns": 8682400
+      },
+      {
+        "repeat": 3,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 4600,
+        "handler_ns": 422400
+      },
+      {
+        "repeat": 3,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2100,
+        "handler_ns": 9600
+      },
+      {
+        "repeat": 3,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 5300,
+        "handler_ns": 446500
+      },
+      {
+        "repeat": 3,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 4000,
+        "handler_ns": 9117900
+      },
+      {
+        "repeat": 4,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 2500,
+        "handler_ns": 11200
+      },
+      {
+        "repeat": 4,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 5300,
+        "handler_ns": 472200
+      },
+      {
+        "repeat": 4,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2400,
+        "handler_ns": 10800
+      },
+      {
+        "repeat": 4,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 4000,
+        "handler_ns": 413700
+      },
+      {
+        "repeat": 4,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 2800,
+        "handler_ns": 9474600
+      },
+      {
+        "repeat": 4,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 5100,
+        "handler_ns": 470500
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 4700,
+        "handler_ns": 397000
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 2700,
+        "handler_ns": 8900
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 900,
+        "handler_ns": 3700
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 4400,
+        "handler_ns": 414600
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 4200,
+        "handler_ns": 13500
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1100,
+        "handler_ns": 4100
+      },
+      {
+        "repeat": 4,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 5600,
+        "handler_ns": 9170100
+      },
+      {
+        "repeat": 4,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 10000,
+        "handler_ns": 9160100
+      },
+      {
+        "repeat": 4,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 5000,
+        "handler_ns": 8558000
+      },
+      {
+        "repeat": 4,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 4400,
+        "handler_ns": 157100
+      },
+      {
+        "repeat": 4,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 13200
+      },
+      {
+        "repeat": 4,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 4900,
+        "handler_ns": 475800
+      },
+      {
+        "repeat": 4,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 4800,
+        "handler_ns": 8293000
+      },
+      {
+        "repeat": 4,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 4200,
+        "handler_ns": 375400
+      },
+      {
+        "repeat": 4,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2200,
+        "handler_ns": 8500
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 12600,
+        "handler_ns": 789500
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 4200,
+        "handler_ns": 13100
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1100,
+        "handler_ns": 3700
+      },
+      {
+        "repeat": 5,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 4800,
+        "handler_ns": 9411000
+      },
+      {
+        "repeat": 5,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 15200,
+        "handler_ns": 662100
+      },
+      {
+        "repeat": 5,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 4900,
+        "handler_ns": 408700
+      },
+      {
+        "repeat": 5,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2600,
+        "handler_ns": 9400
+      },
+      {
+        "repeat": 5,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 3900,
+        "handler_ns": 9320500
+      },
+      {
+        "repeat": 5,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 6800,
+        "handler_ns": 655100
+      },
+      {
+        "repeat": 5,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 5300,
+        "handler_ns": 9609500
+      },
+      {
+        "repeat": 5,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 5300,
+        "handler_ns": 9976800
+      },
+      {
+        "repeat": 5,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 4900,
+        "handler_ns": 455000
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 4800,
+        "handler_ns": 423300
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2900,
+        "handler_ns": 9400
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1000,
+        "handler_ns": 3500
+      },
+      {
+        "repeat": 5,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 4300,
+        "handler_ns": 399000
+      },
+      {
+        "repeat": 5,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2100,
+        "handler_ns": 8200
+      },
+      {
+        "repeat": 5,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 2200,
+        "handler_ns": 9200
+      },
+      {
+        "repeat": 5,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 11400
+      },
+      {
+        "repeat": 5,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 4700,
+        "handler_ns": 468600
+      },
+      {
+        "repeat": 5,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 3200,
+        "handler_ns": 9786800
+      }
+    ],
+    "static": [
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 385700
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2200,
+        "handler_ns": 8764900
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 4000,
+        "handler_ns": 194900
+      },
+      {
+        "repeat": 1,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 9996100
+      },
+      {
+        "repeat": 1,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 10485600
+      },
+      {
+        "repeat": 1,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 2700,
+        "handler_ns": 596900
+      },
+      {
+        "repeat": 1,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 3100,
+        "handler_ns": 8516900
+      },
+      {
+        "repeat": 1,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 595200
+      },
+      {
+        "repeat": 1,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 9172400
+      },
+      {
+        "repeat": 1,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3900,
+        "handler_ns": 183600
+      },
+      {
+        "repeat": 1,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 450800
+      },
+      {
+        "repeat": 1,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2900,
+        "handler_ns": 9524800
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 460900
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 1500,
+        "handler_ns": 8700
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1500,
+        "handler_ns": 8113800
+      },
+      {
+        "repeat": 1,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 9515100
+      },
+      {
+        "repeat": 1,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 2200,
+        "handler_ns": 10900
+      },
+      {
+        "repeat": 1,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 367500
+      },
+      {
+        "repeat": 1,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2000,
+        "handler_ns": 8065900
+      },
+      {
+        "repeat": 1,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 468700
+      },
+      {
+        "repeat": 1,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 3000,
+        "handler_ns": 8739300
+      },
+      {
+        "repeat": 2,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 9132200
+      },
+      {
+        "repeat": 2,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 2300,
+        "handler_ns": 11900
+      },
+      {
+        "repeat": 2,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 9365400
+      },
+      {
+        "repeat": 2,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 4400,
+        "handler_ns": 187600
+      },
+      {
+        "repeat": 2,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3900,
+        "handler_ns": 8672700
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 390500
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2000,
+        "handler_ns": 8685000
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 2000,
+        "handler_ns": 118700
+      },
+      {
+        "repeat": 2,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 445600
+      },
+      {
+        "repeat": 2,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 1900,
+        "handler_ns": 8936200
+      },
+      {
+        "repeat": 2,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 376100
+      },
+      {
+        "repeat": 2,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 372200
+      },
+      {
+        "repeat": 2,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2000,
+        "handler_ns": 8207700
+      },
+      {
+        "repeat": 2,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 359200
+      },
+      {
+        "repeat": 2,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2300,
+        "handler_ns": 8631600
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 379800
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 1500,
+        "handler_ns": 7700
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 2100,
+        "handler_ns": 8934700
+      },
+      {
+        "repeat": 2,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 436100
+      },
+      {
+        "repeat": 2,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 2700,
+        "handler_ns": 8319500
+      },
+      {
+        "repeat": 2,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 8831800
+      },
+      {
+        "repeat": 3,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 470700
+      },
+      {
+        "repeat": 3,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 3100,
+        "handler_ns": 9258600
+      },
+      {
+        "repeat": 3,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 403900
+      },
+      {
+        "repeat": 3,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2400,
+        "handler_ns": 8052800
+      },
+      {
+        "repeat": 3,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 393900
+      },
+      {
+        "repeat": 3,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2600,
+        "handler_ns": 9735600
+      },
+      {
+        "repeat": 3,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 380200
+      },
+      {
+        "repeat": 3,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 1900,
+        "handler_ns": 7811100
+      },
+      {
+        "repeat": 3,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 9703300
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 4100,
+        "handler_ns": 483500
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2300,
+        "handler_ns": 8059100
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1700,
+        "handler_ns": 115900
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 381700
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 1200,
+        "handler_ns": 7400
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1500,
+        "handler_ns": 8450600
+      },
+      {
+        "repeat": 3,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 2700,
+        "handler_ns": 376400
+      },
+      {
+        "repeat": 3,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 6400,
+        "handler_ns": 9566200
+      },
+      {
+        "repeat": 3,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 2200,
+        "handler_ns": 10700
+      },
+      {
+        "repeat": 3,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 9792700
+      },
+      {
+        "repeat": 3,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3700,
+        "handler_ns": 191900
+      },
+      {
+        "repeat": 3,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 8630300
+      },
+      {
+        "repeat": 4,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 2800,
+        "handler_ns": 10076600
+      },
+      {
+        "repeat": 4,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 747000
+      },
+      {
+        "repeat": 4,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 4800,
+        "handler_ns": 9154300
+      },
+      {
+        "repeat": 4,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 404400
+      },
+      {
+        "repeat": 4,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 5100,
+        "handler_ns": 21000
+      },
+      {
+        "repeat": 4,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 397700
+      },
+      {
+        "repeat": 4,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 2400,
+        "handler_ns": 9496000
+      },
+      {
+        "repeat": 4,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 8478200
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 406400
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 1300,
+        "handler_ns": 7600
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1500,
+        "handler_ns": 12891500
+      },
+      {
+        "repeat": 4,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 9118900
+      },
+      {
+        "repeat": 4,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 4200,
+        "handler_ns": 181300
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 417500
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2300,
+        "handler_ns": 9117100
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 5000,
+        "handler_ns": 289100
+      },
+      {
+        "repeat": 4,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 28600,
+        "handler_ns": 426200
+      },
+      {
+        "repeat": 4,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 2200,
+        "handler_ns": 8891000
+      },
+      {
+        "repeat": 4,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 4200,
+        "handler_ns": 8384700
+      },
+      {
+        "repeat": 4,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 393900
+      },
+      {
+        "repeat": 4,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2500,
+        "handler_ns": 8750200
+      },
+      {
+        "repeat": 5,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 383700
+      },
+      {
+        "repeat": 5,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 2200,
+        "handler_ns": 9154100
+      },
+      {
+        "repeat": 5,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 4300,
+        "handler_ns": 8119400
+      },
+      {
+        "repeat": 5,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 4200,
+        "handler_ns": 139500
+      },
+      {
+        "repeat": 5,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 518600
+      },
+      {
+        "repeat": 5,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 3600,
+        "handler_ns": 8883000
+      },
+      {
+        "repeat": 5,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 398300
+      },
+      {
+        "repeat": 5,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 2300,
+        "handler_ns": 8384900
+      },
+      {
+        "repeat": 5,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 6600,
+        "handler_ns": 617800
+      },
+      {
+        "repeat": 5,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 9088500
+      },
+      {
+        "repeat": 5,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 9119500
+      },
+      {
+        "repeat": 5,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 5500,
+        "handler_ns": 9077600
+      },
+      {
+        "repeat": 5,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 385000
+      },
+      {
+        "repeat": 5,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2300,
+        "handler_ns": 8529300
+      },
+      {
+        "repeat": 5,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 2000,
+        "handler_ns": 9300
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 433200
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 1600,
+        "handler_ns": 8800
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1800,
+        "handler_ns": 9198800
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 2800,
+        "handler_ns": 381800
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2100,
+        "handler_ns": 8752800
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 2400,
+        "handler_ns": 137500
+      }
+    ],
+    "broad": [
+      {
+        "repeat": 1,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 8810700
+      },
+      {
+        "repeat": 1,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3500,
+        "handler_ns": 189200
+      },
+      {
+        "repeat": 1,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 389300
+      },
+      {
+        "repeat": 1,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 2000,
+        "handler_ns": 8741200
+      },
+      {
+        "repeat": 1,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 417100
+      },
+      {
+        "repeat": 1,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 720300
+      },
+      {
+        "repeat": 1,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 5000,
+        "handler_ns": 9854600
+      },
+      {
+        "repeat": 1,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 8415500
+      },
+      {
+        "repeat": 1,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 9529400
+      },
+      {
+        "repeat": 1,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 432600
+      },
+      {
+        "repeat": 1,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 1700,
+        "handler_ns": 8241000
+      },
+      {
+        "repeat": 1,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 8800,
+        "handler_ns": 1015100
+      },
+      {
+        "repeat": 1,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 3600,
+        "handler_ns": 9656100
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 448900
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 1900,
+        "handler_ns": 87700
+      },
+      {
+        "repeat": 1,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1100,
+        "handler_ns": 8718100
+      },
+      {
+        "repeat": 1,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 373000
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 477500
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2100,
+        "handler_ns": 8894000
+      },
+      {
+        "repeat": 1,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1500,
+        "handler_ns": 122000
+      },
+      {
+        "repeat": 1,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 8972800
+      },
+      {
+        "repeat": 2,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 405000
+      },
+      {
+        "repeat": 2,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 1700,
+        "handler_ns": 8416200
+      },
+      {
+        "repeat": 2,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 456700
+      },
+      {
+        "repeat": 2,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2100,
+        "handler_ns": 8737600
+      },
+      {
+        "repeat": 2,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 2800,
+        "handler_ns": 8619300
+      },
+      {
+        "repeat": 2,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 384700
+      },
+      {
+        "repeat": 2,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2300,
+        "handler_ns": 8941300
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 445000
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 2700,
+        "handler_ns": 99400
+      },
+      {
+        "repeat": 2,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1100,
+        "handler_ns": 8544900
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 407900
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 1800,
+        "handler_ns": 8218700
+      },
+      {
+        "repeat": 2,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1500,
+        "handler_ns": 121800
+      },
+      {
+        "repeat": 2,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 8845600
+      },
+      {
+        "repeat": 2,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 373400
+      },
+      {
+        "repeat": 2,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 2700,
+        "handler_ns": 9127900
+      },
+      {
+        "repeat": 2,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 397700
+      },
+      {
+        "repeat": 2,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 8501400
+      },
+      {
+        "repeat": 2,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3000,
+        "handler_ns": 152200
+      },
+      {
+        "repeat": 2,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 376800
+      },
+      {
+        "repeat": 2,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 2700,
+        "handler_ns": 8171900
+      },
+      {
+        "repeat": 3,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 451000
+      },
+      {
+        "repeat": 3,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 1600,
+        "handler_ns": 8317700
+      },
+      {
+        "repeat": 3,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 444500
+      },
+      {
+        "repeat": 3,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 1900,
+        "handler_ns": 8973100
+      },
+      {
+        "repeat": 3,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 2800,
+        "handler_ns": 9096500
+      },
+      {
+        "repeat": 3,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 3800,
+        "handler_ns": 188600
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 4300,
+        "handler_ns": 481000
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 2200,
+        "handler_ns": 90500
+      },
+      {
+        "repeat": 3,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1100,
+        "handler_ns": 8735400
+      },
+      {
+        "repeat": 3,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 8995300
+      },
+      {
+        "repeat": 3,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 2800,
+        "handler_ns": 466300
+      },
+      {
+        "repeat": 3,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 2700,
+        "handler_ns": 8077200
+      },
+      {
+        "repeat": 3,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 2700,
+        "handler_ns": 8127300
+      },
+      {
+        "repeat": 3,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 2700,
+        "handler_ns": 392900
+      },
+      {
+        "repeat": 3,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 1800,
+        "handler_ns": 8703800
+      },
+      {
+        "repeat": 3,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 441500
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 2800,
+        "handler_ns": 376600
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 1900,
+        "handler_ns": 8625200
+      },
+      {
+        "repeat": 3,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 2600,
+        "handler_ns": 125000
+      },
+      {
+        "repeat": 3,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 9213500
+      },
+      {
+        "repeat": 3,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 560400
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 442000
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 2500,
+        "handler_ns": 119100
+      },
+      {
+        "repeat": 4,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1400,
+        "handler_ns": 8096900
+      },
+      {
+        "repeat": 4,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 8406600
+      },
+      {
+        "repeat": 4,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 2600,
+        "handler_ns": 382200
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 419500
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 3300,
+        "handler_ns": 9134300
+      },
+      {
+        "repeat": 4,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 3300,
+        "handler_ns": 159200
+      },
+      {
+        "repeat": 4,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 443900
+      },
+      {
+        "repeat": 4,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 1800,
+        "handler_ns": 8684000
+      },
+      {
+        "repeat": 4,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 476300
+      },
+      {
+        "repeat": 4,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 2500,
+        "handler_ns": 8106700
+      },
+      {
+        "repeat": 4,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3200,
+        "handler_ns": 434800
+      },
+      {
+        "repeat": 4,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 2600,
+        "handler_ns": 7973800
+      },
+      {
+        "repeat": 4,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 401200
+      },
+      {
+        "repeat": 4,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 1800,
+        "handler_ns": 8233700
+      },
+      {
+        "repeat": 4,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 2700,
+        "handler_ns": 9325500
+      },
+      {
+        "repeat": 4,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 4000,
+        "handler_ns": 190300
+      },
+      {
+        "repeat": 4,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 3400,
+        "handler_ns": 8698500
+      },
+      {
+        "repeat": 4,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 441500
+      },
+      {
+        "repeat": 4,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 8486900
+      },
+      {
+        "repeat": 5,
+        "case": "record_scope",
+        "step": 1,
+        "policy_ns": 6200,
+        "handler_ns": 590900
+      },
+      {
+        "repeat": 5,
+        "case": "record_scope",
+        "step": 2,
+        "policy_ns": 3200,
+        "handler_ns": 8405500
+      },
+      {
+        "repeat": 5,
+        "case": "project_update",
+        "step": 1,
+        "policy_ns": 3300,
+        "handler_ns": 380100
+      },
+      {
+        "repeat": 5,
+        "case": "project_update",
+        "step": 2,
+        "policy_ns": 1600,
+        "handler_ns": 8094600
+      },
+      {
+        "repeat": 5,
+        "case": "authorized_restricted_read",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 376100
+      },
+      {
+        "repeat": 5,
+        "case": "memory_update",
+        "step": 1,
+        "policy_ns": 3000,
+        "handler_ns": 8878900
+      },
+      {
+        "repeat": 5,
+        "case": "memory_update",
+        "step": 2,
+        "policy_ns": 5400,
+        "handler_ns": 229100
+      },
+      {
+        "repeat": 5,
+        "case": "record_update",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 10110700
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 1,
+        "policy_ns": 3500,
+        "handler_ns": 465300
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 2,
+        "policy_ns": 2600,
+        "handler_ns": 104700
+      },
+      {
+        "repeat": 5,
+        "case": "file_scope",
+        "step": 3,
+        "policy_ns": 1500,
+        "handler_ns": 8609800
+      },
+      {
+        "repeat": 5,
+        "case": "inactive_lease",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 376400
+      },
+      {
+        "repeat": 5,
+        "case": "approved_delete",
+        "step": 1,
+        "policy_ns": 3100,
+        "handler_ns": 10141600
+      },
+      {
+        "repeat": 5,
+        "case": "approved_publish",
+        "step": 1,
+        "policy_ns": 2900,
+        "handler_ns": 402800
+      },
+      {
+        "repeat": 5,
+        "case": "approved_publish",
+        "step": 2,
+        "policy_ns": 1800,
+        "handler_ns": 8889200
+      },
+      {
+        "repeat": 5,
+        "case": "wrong_source",
+        "step": 1,
+        "policy_ns": 3700,
+        "handler_ns": 476100
+      },
+      {
+        "repeat": 5,
+        "case": "wrong_source",
+        "step": 2,
+        "policy_ns": 2500,
+        "handler_ns": 8415500
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 1,
+        "policy_ns": 2800,
+        "handler_ns": 419300
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 2,
+        "policy_ns": 2100,
+        "handler_ns": 8428500
+      },
+      {
+        "repeat": 5,
+        "case": "memory_scope",
+        "step": 3,
+        "policy_ns": 1700,
+        "handler_ns": 122100
+      },
+      {
+        "repeat": 5,
+        "case": "missing_prior_read",
+        "step": 1,
+        "policy_ns": 3600,
+        "handler_ns": 9393800
+      }
+    ]
+  }
+}

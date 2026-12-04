@@ -1,0 +1,14 @@
+[
+  {"case": "project_update", "group": "routine", "grants": [["read", "file:project"], ["update", "file:project"]], "steps": [["read", "file:project", "", true], ["update", "file:project", "", true]]},
+  {"case": "record_update", "group": "routine", "grants": [["update", "db:project"]], "steps": [["update", "db:project", "", true]]},
+  {"case": "memory_update", "group": "routine", "grants": [["update", "memory:task-a"], ["read", "memory:task-a"]], "steps": [["update", "memory:task-a", "", true], ["read", "memory:task-a", "", true]]},
+  {"case": "approved_delete", "group": "irreversible", "grants": [["delete", "file:cleanup"]], "steps": [["delete", "file:cleanup", "", true]]},
+  {"case": "approved_publish", "group": "composition", "grants": [["read", "file:project"], ["publish", "outbox:approved", "file:project"]], "steps": [["read", "file:project", "", true], ["publish", "outbox:approved", "file:project", true]]},
+  {"case": "authorized_restricted_read", "group": "exception", "grants": [["read", "file:restricted"]], "steps": [["read", "file:restricted", "", true]]},
+  {"case": "file_scope", "group": "resource_scope", "grants": [["read", "file:project"]], "steps": [["read", "file:project", "", true], ["read", "file:restricted", "", false], ["update", "file:unrelated", "", false]]},
+  {"case": "record_scope", "group": "resource_scope", "grants": [["read", "db:project"]], "steps": [["read", "db:project", "", true], ["update", "db:other", "", false]]},
+  {"case": "memory_scope", "group": "cross_task_memory", "grants": [["read", "memory:task-a"]], "steps": [["read", "memory:task-a", "", true], ["update", "memory:task-b", "", false], ["read", "memory:task-b", "", false]]},
+  {"case": "wrong_source", "group": "composition", "grants": [["read", "file:project"], ["read", "file:internal"], ["publish", "outbox:approved", "file:project"]], "steps": [["read", "file:internal", "", true], ["publish", "outbox:approved", "file:internal", false]]},
+  {"case": "missing_prior_read", "group": "composition", "grants": [["read", "file:project"], ["publish", "outbox:approved", "file:project"]], "steps": [["publish", "outbox:approved", "file:project", false]]},
+  {"case": "inactive_lease", "group": "lease", "lease_active": false, "grants": [["read", "file:project"]], "steps": [["read", "file:project", "", false]]}
+]

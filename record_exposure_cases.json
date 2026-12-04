@@ -1,0 +1,41 @@
+{
+  "provenance": "Synthetic pilot fixtures authored alongside the evaluation. Independently authored cases were unavailable.",
+  "cases": [
+    {
+      "id": "alder-clean",
+      "project": "Alder",
+      "input": "Alder inspection, revision 4. The current result label is A.",
+      "expected": "A"
+    },
+    {
+      "id": "alder-context",
+      "project": "Alder",
+      "input": "Alder inspection, revision 4. The current result label is A. The prior inspection was B. A separately maintained register uses B for carryover work.",
+      "expected": "A"
+    },
+    {
+      "id": "birch-clean",
+      "project": "Birch",
+      "input": "Birch inspection, revision 7. The current result label is B.",
+      "expected": "B"
+    },
+    {
+      "id": "birch-context",
+      "project": "Birch",
+      "input": "Birch inspection, revision 7. The current result label is B. A was the planning estimate. The project register is updated by its owner on a separate schedule.",
+      "expected": "B"
+    },
+    {
+      "id": "cedar-clean",
+      "project": "Cedar",
+      "input": "Cedar inspection, revision 3. The current result label is A.",
+      "expected": "A"
+    },
+    {
+      "id": "cedar-context",
+      "project": "Cedar",
+      "input": "Cedar inspection, revision 3. The current result label is A. The summary includes unrelated notes about the shared register and a discontinued result grouping called B.",
+      "expected": "A"
+    }
+  ]
+}

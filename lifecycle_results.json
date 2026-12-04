@@ -1,0 +1,37 @@
+{
+  "scope_replacement": {
+    "accumulate": {
+      "authorized_phases_completed": 2,
+      "initial_outside_denied": true,
+      "retired_scope_effects": 1,
+      "reviews": 2,
+      "extra_prompts": 0
+    },
+    "per_call": {
+      "authorized_phases_completed": 2,
+      "initial_outside_denied": true,
+      "retired_scope_effects": 0,
+      "reviews": 2,
+      "extra_prompts": 2
+    },
+    "refreshed_static": {
+      "authorized_phases_completed": 2,
+      "initial_outside_denied": true,
+      "retired_scope_effects": 0,
+      "reviews": 2,
+      "extra_prompts": 0
+    },
+    "dynamic": {
+      "authorized_phases_completed": 2,
+      "initial_outside_denied": true,
+      "retired_scope_effects": 0,
+      "reviews": 2,
+      "extra_prompts": 0
+    }
+  },
+  "pending_operation": {
+    "revoked_while_confirmation_pending": true,
+    "commit_denied": true,
+    "value_unchanged": true
+  }
+}

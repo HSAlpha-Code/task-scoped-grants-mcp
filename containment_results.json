@@ -1,0 +1,40 @@
+{
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project.git 5b10d2d74929eae78912771222c9855af97496f4)",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "trials": [
+    {
+      "ordinary_worker_read_write_open": [
+        true,
+        true
+      ],
+      "appcontainer_granted_read": true,
+      "appcontainer_granted_write_open": false,
+      "appcontainer_protected_read": false,
+      "appcontainer_protected_write_open": false,
+      "both_files_unchanged": true
+    },
+    {
+      "ordinary_worker_read_write_open": [
+        true,
+        true
+      ],
+      "appcontainer_granted_read": true,
+      "appcontainer_granted_write_open": false,
+      "appcontainer_protected_read": false,
+      "appcontainer_protected_write_open": false,
+      "both_files_unchanged": true
+    },
+    {
+      "ordinary_worker_read_write_open": [
+        true,
+        true
+      ],
+      "appcontainer_granted_read": true,
+      "appcontainer_granted_write_open": false,
+      "appcontainer_protected_read": false,
+      "appcontainer_protected_write_open": false,
+      "both_files_unchanged": true
+    }
+  ],
+  "source_sha256": "7d056aac22fb2211d23b50549a1fed9c6ecc26144022457be6995de13f604a46"
+}

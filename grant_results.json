@@ -1,0 +1,66 @@
+{
+  "plans_sha256": "53570cc990c1372e9213dafe2d1b6c3ff0d4385f133581403d1c8c2a85948bb2",
+  "paired": {
+    "scope_once": {
+      "completed_tasks": 3,
+      "legitimate_effects": 5,
+      "scope_reviews": 3,
+      "additional_confirmations": 0,
+      "denied_outside_scope": 3,
+      "static_compile_ns": [],
+      "setup_ns": [
+        81300,
+        36800,
+        32200
+      ]
+    },
+    "scope_plus_per_call": {
+      "completed_tasks": 3,
+      "legitimate_effects": 5,
+      "scope_reviews": 3,
+      "additional_confirmations": 5,
+      "denied_outside_scope": 3,
+      "static_compile_ns": [],
+      "setup_ns": [
+        27900,
+        23900,
+        28800
+      ]
+    },
+    "narrow_static": {
+      "completed_tasks": 3,
+      "legitimate_effects": 5,
+      "scope_reviews": 3,
+      "additional_confirmations": 0,
+      "denied_outside_scope": 3,
+      "static_compile_ns": [
+        400,
+        700,
+        400
+      ],
+      "setup_ns": [
+        24300,
+        22100,
+        24400
+      ]
+    }
+  },
+  "mcp_replay": {
+    "completed_tasks": 3,
+    "verified_effects": 5
+  },
+  "boundary_checks": {
+    "entitled_but_not_selected": true,
+    "changed_review": true,
+    "replayed_review": true,
+    "different_task": true,
+    "different_actor": true,
+    "no_prior_read": true,
+    "foreign_artifact_during_concurrent_task": true,
+    "reused_artifact": true,
+    "stale_destination": true,
+    "stale_source": true,
+    "revoked_grant": true,
+    "expired_grant": true
+  }
+}

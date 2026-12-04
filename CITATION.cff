@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper."
+title: "Task-Scoped Grants for MCP Agents: research artifact"
+type: software
+authors:
+  - family-names: Sharma
+    given-names: Hemant
+    affiliation: "Lakshmi Narain College of Technology & Science, Bhopal, India"
+repository-code: "https://github.com/HSAlpha-Code/task-scoped-grants-mcp"
+keywords:
+  - agent security
+  - least privilege
+  - Model Context Protocol
+  - runtime authorization
+  - task-scoped grants
+preferred-citation:
+  type: conference-paper
+  title: "Task-Scoped Grants for MCP Agents: A Feasibility Study of Gateway, OS, and Lifecycle Enforcement"
+  authors:
+    - family-names: Sharma
+      given-names: Hemant
+  conference:
+    name: "ICIDACT 2026"
+  year: 2026

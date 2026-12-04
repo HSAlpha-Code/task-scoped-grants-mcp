@@ -1,0 +1,6 @@
+# Remaining evaluation
+
+1. **Independent live-agent corpus.** Ask external authors to specify fictional tasks, expected effects, ambiguous delegation, and review decisions before evaluating the system. Compare attempts, executed effects, recovery after denial, completion, approval decisions, and timing. Use independently reviewed defensive evaluations for untrusted document exposure. Keep model-generated requests distinguishable from control stimuli.
+2. **Human review study.** Obtain applicable approval before recruitment. Measure task selection time, review time and accuracy, understanding of granted authority, completion, and perceived interruption across matched policies. Include initial and replacement reviews and randomized condition order.
+3. **Containment and lifecycle integration.** Add actual file mutation and a database identity boundary. Evaluate revocation against in-flight worker operations and independently enforced commit policies. Compare a refreshed static policy and dynamic grants using equivalent update timing and configuration effort.
+4. **Provenance.** Preserve source and destination version checks while evaluating independently specified typed transformations, multiple concurrent sessions, and host-mediated egress. Treat arbitrary model text as a distinct information-flow problem.

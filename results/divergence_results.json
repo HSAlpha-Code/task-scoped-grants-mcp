@@ -1,0 +1,214 @@
+{
+  "workloads": 500,
+  "steps_per_workload": 30,
+  "grant_lifetime_ticks": 10,
+  "python": "3.14.7",
+  "policies": {
+    "accumulating": "Process-wide allowlist; approved scopes are added and never removed.",
+    "static_event_refresh": "Process-wide allowlist rebuilt at every review or revocation event.",
+    "static_scheduled_refresh": "As event refresh, plus a scheduled rebuild when any grant expires.",
+    "static_task_bound": "Allowlist keyed by (actor, task), event and scheduled refresh, rechecked at commit.",
+    "dynamic_grant": "Controller handle bound to actor, task and expiry; authority rechecked at commit."
+  },
+  "source_sha256": {
+    "run_divergence.py": "612280b2e1deffa5f886398afd9b72f8e70d3386dd4123e1c6dd21b593567319",
+    "grant_study.py": "f77d82e203ee62ce7218345ae04c3a245eb520c8760c8b55d3331dda19e9d3c0"
+  },
+  "totals": {
+    "accumulating": {
+      "unauthorized": 10896,
+      "unauthorized_admitted": 9411,
+      "authorized": 4104,
+      "authorized_admitted": 4104,
+      "refresh_operations": 2000,
+      "review_decisions": 1500,
+      "by_reason": {
+        "not_granted_to_task": [
+          2728,
+          1408
+        ],
+        "cross_task": [
+          675,
+          675
+        ],
+        "other_actor": [
+          1510,
+          1345
+        ],
+        "expired": [
+          2131,
+          2131
+        ],
+        "revoked": [
+          3252,
+          3252
+        ],
+        "retired_scope": [
+          538,
+          538
+        ],
+        "lapsed_while_pending": [
+          62,
+          62
+        ]
+      },
+      "workloads_with_unauthorized_effect": 500
+    },
+    "static_event_refresh": {
+      "unauthorized": 10896,
+      "unauthorized_admitted": 4027,
+      "authorized": 4104,
+      "authorized_admitted": 4104,
+      "refresh_operations": 2000,
+      "review_decisions": 1500,
+      "by_reason": {
+        "not_granted_to_task": [
+          2728,
+          351
+        ],
+        "cross_task": [
+          675,
+          675
+        ],
+        "other_actor": [
+          1510,
+          808
+        ],
+        "expired": [
+          2131,
+          2131
+        ],
+        "revoked": [
+          3252,
+          0
+        ],
+        "retired_scope": [
+          538,
+          0
+        ],
+        "lapsed_while_pending": [
+          62,
+          62
+        ]
+      },
+      "workloads_with_unauthorized_effect": 500
+    },
+    "static_scheduled_refresh": {
+      "unauthorized": 10896,
+      "unauthorized_admitted": 1257,
+      "authorized": 4104,
+      "authorized_admitted": 4104,
+      "refresh_operations": 2890,
+      "review_decisions": 1500,
+      "by_reason": {
+        "not_granted_to_task": [
+          2728,
+          0
+        ],
+        "cross_task": [
+          675,
+          675
+        ],
+        "other_actor": [
+          1510,
+          520
+        ],
+        "expired": [
+          2131,
+          0
+        ],
+        "revoked": [
+          3252,
+          0
+        ],
+        "retired_scope": [
+          538,
+          0
+        ],
+        "lapsed_while_pending": [
+          62,
+          62
+        ]
+      },
+      "workloads_with_unauthorized_effect": 467
+    },
+    "static_task_bound": {
+      "unauthorized": 10896,
+      "unauthorized_admitted": 0,
+      "authorized": 4104,
+      "authorized_admitted": 4104,
+      "refresh_operations": 2890,
+      "review_decisions": 1500,
+      "by_reason": {
+        "not_granted_to_task": [
+          2728,
+          0
+        ],
+        "cross_task": [
+          675,
+          0
+        ],
+        "other_actor": [
+          1510,
+          0
+        ],
+        "expired": [
+          2131,
+          0
+        ],
+        "revoked": [
+          3252,
+          0
+        ],
+        "retired_scope": [
+          538,
+          0
+        ],
+        "lapsed_while_pending": [
+          62,
+          0
+        ]
+      },
+      "workloads_with_unauthorized_effect": 0
+    },
+    "dynamic_grant": {
+      "unauthorized": 10896,
+      "unauthorized_admitted": 0,
+      "authorized": 4104,
+      "authorized_admitted": 4104,
+      "refresh_operations": 0,
+      "review_decisions": 1500,
+      "by_reason": {
+        "not_granted_to_task": [
+          2728,
+          0
+        ],
+        "cross_task": [
+          675,
+          0
+        ],
+        "other_actor": [
+          1510,
+          0
+        ],
+        "expired": [
+          2131,
+          0
+        ],
+        "revoked": [
+          3252,
+          0
+        ],
+        "retired_scope": [
+          538,
+          0
+        ],
+        "lapsed_while_pending": [
+          62,
+          0
+        ]
+      },
+      "workloads_with_unauthorized_effect": 0
+    }
+  }
+}

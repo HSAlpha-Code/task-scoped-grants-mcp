@@ -1,0 +1,24 @@
+{
+  "plans": [
+    {
+      "task": "brief",
+      "steps": [
+        {"op": "read", "resource": "file:brief"},
+        {"op": "update", "resource": "db:status"}
+      ]
+    },
+    {
+      "task": "notes",
+      "steps": [
+        {"op": "read", "resource": "file:notes"}
+      ]
+    },
+    {
+      "task": "memory",
+      "steps": [
+        {"op": "update", "resource": "memory:alpha"},
+        {"op": "read", "resource": "memory:alpha"}
+      ]
+    }
+  ]
+}
