@@ -67,6 +67,10 @@ Live model sampling is not bit-for-bit repeatable across machines or runs, so ex
 
 The fixtures and adversarial documents are author-written and synthetic. All review decisions are simulated. Record writes have no enforcement boundary independent of the gateway. See the paper's Discussion and Limitations section for details.
 
+## License
+
+The source code is licensed under the [MIT License](LICENSE). The data, results, fixtures, figures and documentation are licensed under [CC BY 4.0](LICENSE-DATA).
+
 ## Citation
 
 See [CITATION.cff](CITATION.cff).

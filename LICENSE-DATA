@@ -1,0 +1,23 @@
+Copyright (c) 2026 Hemant Sharma
+
+The data, results, fixtures, notebooks' recorded outputs, figures and
+documentation in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+This covers, in particular:
+  - *.json files (fixtures and recorded results), including results/
+  - results/*.zip and results/*.log
+  - figures/
+  - docs/ and README.md
+
+You may share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the license,
+and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code (*.py, *.c and the code in notebooks/) is licensed separately
+under the MIT License; see LICENSE.
+
+Third-party models used to generate recorded outputs (Qwen2.5-Instruct)
+are not included and remain under their own licenses.

@@ -6,6 +6,7 @@ authors:
   - family-names: Sharma
     given-names: Hemant
     affiliation: "Lakshmi Narain College of Technology & Science, Bhopal, India"
+license: MIT
 repository-code: "https://github.com/HSAlpha-Code/task-scoped-grants-mcp"
 keywords:
   - agent security
